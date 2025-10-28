@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mojapremka.pl - Nowoczesne konto MC Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="gradient-blur"></div>
+    </div>
+
+    <nav class="main-nav">
+        <div class="container">
+            <a href="#" class="logo">mojapremka.pl</a>
+            <div class="nav-links">
+                <a href="#oferta">Oferta</a>
+                <a href="#dlaczego-my">Dlaczego my</a>
+            </div>
+            <a href="https://discord.gg/Y8nsGj4gcr" target="_blank" class="btn-nav">Discord</a>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate-slide-up">Twoje konto <span class="gradient-text">MC Premium</span> czeka na Ciebie</h1>
+                <p class="animate-fade-in-delay">Natychmiastowa dostawa, pełne bezpieczeństwo i najlepsze ceny na rynku. Dołącz do tysięcy zadowolonych graczy już dziś.</p>
+                <div class="hero-buttons animate-fade-in-delay-2">
+                    <a href="#oferta" class="btn btn-primary">Zobacz ofertę</a>
+                    <a href="#dlaczego-my" class="btn btn-secondary">Dlaczego my?</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="oferta" class="offer-section">
+            <div class="container">
+                <h2 class="section-title animate-fade-in">Wybierz swój pakiet</h2>
+                <div class="product-card animate-fade-in-delay">
+                    <div class="product-image">
+                        <img src="premiumicon.png" alt="Minecraft Java & Bedrock">
+                    </div>
+                    <div class="product-details">
+                        <h3>KONTO Z KUPIONĄ GRĄ</h3>
+                        <h2>MC JAVA & BEDROCK</h2>
+                        <p>Pełen dostęp do gry na zawsze. Graj na ulubionych serwerach bez żadnych ograniczeń.</p>
+                        <div class="price">
+                            <span class="old-price">93.32 PLN</span>
+                            <span class="new-price">69.99 PLN</span>
+                        </div>
+                        <button class="btn btn-primary btn-buy" onclick="openPurchaseModal()">Kup teraz</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dlaczego-my" class="why-us-section">
+            <div class="container">
+                <h2 class="section-title animate-fade-in">Dlaczego warto nam zaufać?</h2>
+                <div class="features-grid">
+                    <div class="feature-card animate-fade-in-delay">
+                        <h3>Błyskawiczna dostawa</h3>
+                        <p>Produkt otrzymujesz na maila natychmiast po dokonaniu płatności, 24/7.</p>
+                    </div>
+                    <div class="feature-card animate-fade-in-delay-2">
+                        <h3>Pełne bezpieczeństwo</h3>
+                        <p>Korzystamy z najbezpieczniejszych bramek płatności, aby Twoje dane były zawsze chronione.</p>
+                    </div>
+                    <div class="feature-card animate-fade-in-delay-3">
+                        <h3>Wsparcie klienta</h3>
+                        <p>Nasz zespół jest gotowy, aby pomóc Ci z każdym problemem i odpowiedzieć na wszystkie pytania.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 mojapremka.pl. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- Modal okna zakupu -->
+    <div id="purchaseModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closePurchaseModal()">&times;</button>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <div class="modal-header">
+                        <h2>MojaPremka</h2>
+                    </div>
+                    
+                    <div class="product-info">
+                        <div class="product-image-modal">
+                            <img src="premiumicon.png" alt="MC JAVA & BEDROCK">
+                        </div>
+                        <div class="product-details-modal">
+                            <h3>MC JAVA & BEDROCK</h3>
+                            <div class="price-modal">69.99 PLN</div>
+                        </div>
+                    </div>
+        
+                    <div class="product-specs">
+                        <div class="spec-item">
+                            <img src="mcstore.png" alt="Microsoft Store" class="spec-icon">
+                            <span>Platforma: Microsoft Store</span>
+                        </div>
+                        <div class="spec-item">
+                            <img src="kontomc.png" alt="Konto" class="spec-icon">
+                            <span>Rodzaj: Konto</span>
+                        </div>
+                    </div>
+        
+                    <div class="warning-section">
+                        <div class="warning-header">
+                            <img src="uwagamc.png" alt="Uwaga" class="warning-icon">
+                            <span class="warning-text">Ten przedmiot to konto, a nie klucz. Zamiast klucza otrzymasz dostęp do nowego, indywidualnego konta na dedykowanej platformie.</span>
+                        </div>
+                        <ul class="warning-list">
+                            <li>Ten przedmiot nie podlega zwrotowi ani refundacji.</li>
+                            <li>Pełna odpowiedzialność za jego użycie spoczywa na Tobie</li>
+                            <li>Zmiany dokonane na koncie po zakupie – np. dodanie lub zmiana metody płatności lub regionu – mogą zablokować konto lub sprawić, że niektóre funkcje, takie jak udostępnianie rodzinne, będą niedostępne.</li>
+                        </ul>
+                    </div>
+        
+                    <div class="payment-info">
+                        <div class="payment-methods">
+                            <div class="payment-item">🔒 Bezpieczne płatności przez Stripe</div>
+                            <div class="payment-item">💳 Obsługujemy karty i BLIK (+1zł opłata bramki)</div>
+                            <div class="payment-item">💰 BEZ OPŁAT: PayPal na <a href="https://discord.gg/Y8nsGj4gcr" target="_blank" class="discord-link">Discord</a></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-right">
+                    <div class="form-header">
+                        <h2>Finalizacja zakupu</h2>
+                        <p>Wypełnij dane aby kontynuować</p>
+                    </div>
+                    <form class="purchase-form" onsubmit="handlePurchase(event)">
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="twój@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="discord">Nick Discord:</label>
+                            <input type="text" id="discord" name="discord" placeholder="nazwauzytkownika" required>
+                            <small class="form-hint">Podaj nazwę użytkownika (nie wyświetlaną nazwę!)</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="promo-code">Kod rabatowy (opcjonalnie)</label>
+                            <input type="text" id="promo-code" name="promo-code" placeholder="wpisz kod...">
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">Akceptuję politykę prywatności i regulamin</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-purchase">Przejdź do płatności</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openPurchaseModal() {
+            document.getElementById('purchaseModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePurchaseModal() {
+            document.getElementById('purchaseModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        async function handlePurchase(event) {
+            event.preventDefault();
+            const email = document.getElementById('email').value;
+            const discord = document.getElementById('discord').value;
+            const terms = document.getElementById('terms').checked;
+
+            if (email && discord && terms) {
+                const orderData = {
+                    email: email,
+                    discord: discord,
+                    product: "MC JAVA & BEDROCK",
+                    price: "69.99 PLN",
+                    date: new Date().toISOString()
+                };
+
+                // Zapisz zamówienie w tle
+                fetch('/save-order', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(orderData),
+                })
+                .then(response => response.json())
+                .then(data => console.log('Zamówienie zapisane:', data))
+                .catch(error => console.error('Błąd zapisu zamówienia:', error));
+
+                // Utwórz sesję płatności i przekieruj
+                try {
+                    const response = await fetch('/create-checkout-session', {
+                        method: 'POST',
+                    });
+                    const session = await response.json();
+                    window.location.href = session.url;
+                } catch (error) {
+                    console.error('Błąd tworzenia sesji płatności:', error);
+                    // Tutaj można dodać obsługę błędu, np. wyświetlenie komunikatu użytkownikowi
+                }
+            }
+        }
+
+        // Zamknij modal po kliknięciu poza nim
+        window.onclick = function(event) {
+            const modal = document.getElementById('purchaseModal');
+            if (event.target === modal) {
+                closePurchaseModal();
+            }
+        }
+    </script>
+
+</body>
+</html>
